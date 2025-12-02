@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+    background-color: snow;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+h1{
+    background-color: #0000FF; 
+    border: #ffffff solid 2px  ;
+    border-radius: 15px;
+    margin-top: -10px;
+    padding: 10px 20px;
+    display: flex;
+    font: arial, sans-serif;
+    color: rgb(243, 245, 255);
+    justify-content: center;
+}
+
+p{
+    margin: 20px;
+    line-height: 1.6;
+    color: #e30a0a;
+    font-size: large;
+}
+
+form{
+    background-color: rgb(243, 245, 255);
+    border: #2e2e2e solid 2px;
+    border-radius: 15px;
+    
+    width: 500px;
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+
+    display: inline;
+
+    
+}
+label{
+    
+    font-weight: bold;
+    color: #2e2e2e;
+    font-size: large;
+    text-align: left;
+}
+
+input[type =submit]{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+form .a:visited{
+    color: #0000FF;
+}

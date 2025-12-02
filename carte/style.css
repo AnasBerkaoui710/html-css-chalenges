@@ -1,0 +1,26 @@
+/* Centrer la carte sur toute la page */
+.container {
+    align-items: center;
+}
+
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 320px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #46d7ff;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+
